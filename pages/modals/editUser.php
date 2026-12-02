@@ -33,11 +33,13 @@
                             <option value="Cabanatuan">Cabanatuan</option>
                             <option value="Cagayan De Oro">Cagayan De Oro</option>
                             <option value="Cebu">Cebu</option>
+                            <option value="Cavite">Cavite</option>
                             <option value="Davao">Davao</option>
                             <option value="Dumaguete">Dumaguete</option>
                             <option value="Gensan">Gensan</option>
                             <option value="Iloilo">Iloilo</option>
                             <option value="La Union">La Union</option>
+                            <option value="Laguna">Laguna</option>
                             <option value="Main Office">Main Office</option>
                             <option value="Naga">Naga</option>
                             <option value="Subic">Subic</option>
@@ -96,20 +98,24 @@
                     <!-- Dropdown to select the sub-department -->
                     <div class="col-md-6">
                         <label for="editSubDepartment" class="form-label">Sub Department</label>
-                        <select id="editSubDepartment" name="editSubDepartment" class="form-select">
+                        <select id="subDepartment" name="subDepartment" class="form-select">
                             <option value="N/A" selected disabled>Choose...</option>
                             <option value="BRANCH - ANGELES">BRANCH - ANGELES</option>
                             <option value="BRANCH - BACOLOD">BRANCH - BACOLOD</option>
                             <option value="BRANCH - BATANGAS">BRANCH - BATANGAS</option>
                             <option value="BRANCH - CABANATUAN">BRANCH - CABANATUAN</option>
                             <option value="BRANCH - CAGAYAN DE ORO">BRANCH - CAGAYAN DE ORO</option>
+                            <option value="BRANCH - CAVITE">BRANCH - CAVITE</option>
                             <option value="BRANCH - CEBU">BRANCH - CEBU</option>
                             <option value="BRANCH - DAVAO">BRANCH - DAVAO</option>
                             <option value="BRANCH - DUMAGUETE">BRANCH - DUMAGUETE</option>
+                            <option value="BRANCH - GENERAL SANTOS">BRANCH - GENERAL SANTOS</option>
                             <option value="BRANCH - GENSAN">BRANCH - GENSAN</option>
                             <option value="BRANCH - ILOILO">BRANCH - ILOILO</option>
                             <option value="BRANCH - LA UNION">BRANCH - LA UNION</option>
+                            <option value="BRANCH - LAGUNA">BRANCH - LAGUNA</option>
                             <option value="BRANCH - MAIN OFFICE">BRANCH - MAIN OFFICE</option>
+                            <option value="BRANCH - METRO MANILA">BRANCH - METRO MANILA</option>
                             <option value="BRANCH - NAGA">BRANCH - NAGA</option>
                             <option value="BRANCH - SUBIC">BRANCH - SUBIC</option>
                             <option value="BRANCH - TACLOBAN">BRANCH - TACLOBAN</option>

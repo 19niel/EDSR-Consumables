@@ -28,12 +28,14 @@
                             <option value="Cabanatuan">Cabanatuan</option>
                             <option value="Cagayan De Oro">Cagayan De Oro</option>
                             <option value="Cebu">Cebu</option>
+                            <option value="Cavite">Cavite</option>
                             <option value="Davao">Davao</option>
                             <option value="Dumaguete">Dumaguete</option>
                             <option value="General Santos">General Santos</option>
                             <option value="Gensan">Gensan</option>
                             <option value="Iloilo">Iloilo</option>
                             <option value="La Union">La Union</option>
+                            <option value="Laguna">Laguna</option>
                             <option value="Main Office">Main Office</option>
                             <option value="Metro Manila">Metro Manila</option>
                             <option value="Naga">Naga</option>
@@ -104,6 +106,7 @@
                             <option value="BRANCH - BATANGAS">BRANCH - BATANGAS</option>
                             <option value="BRANCH - CABANATUAN">BRANCH - CABANATUAN</option>
                             <option value="BRANCH - CAGAYAN DE ORO">BRANCH - CAGAYAN DE ORO</option>
+                            <option value="BRANCH - CAVITE">BRANCH - CAVITE</option>
                             <option value="BRANCH - CEBU">BRANCH - CEBU</option>
                             <option value="BRANCH - DAVAO">BRANCH - DAVAO</option>
                             <option value="BRANCH - DUMAGUETE">BRANCH - DUMAGUETE</option>
@@ -111,6 +114,7 @@
                             <option value="BRANCH - GENSAN">BRANCH - GENSAN</option>
                             <option value="BRANCH - ILOILO">BRANCH - ILOILO</option>
                             <option value="BRANCH - LA UNION">BRANCH - LA UNION</option>
+                            <option value="BRANCH - LAGUNA">BRANCH - LAGUNA</option>
                             <option value="BRANCH - MAIN OFFICE">BRANCH - MAIN OFFICE</option>
                             <option value="BRANCH - METRO MANILA">BRANCH - METRO MANILA</option>
                             <option value="BRANCH - NAGA">BRANCH - NAGA</option>
