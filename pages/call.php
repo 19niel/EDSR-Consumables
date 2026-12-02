@@ -100,7 +100,9 @@
                                             <option value="MM">MM</option>
                                             <option value="ANG">ANG</option>
                                             <option value="CAB">CAB</option>
+                                            <option value="CAV">CAV</option>
                                             <option value="LAU">LAU</option>
+                                            <option value="LAG">LAG</option>
                                             <option value="BAT">BAT</option>
                                             <option value="NAG">NAG</option>
                                             <option value="SUB">SUB</option>
@@ -144,7 +146,9 @@
                                             <option value="MM">MM</option>
                                             <option value="ANG">ANG</option>
                                             <option value="CAB">CAB</option>
+                                            <option value="CAV">CAV</option>
                                             <option value="LAU">LAU</option>
+                                            <option value="LAG">LAG</option>
                                             <option value="BAT">BAT</option>
                                             <option value="NAG">NAG</option>
                                             <option value="SUB">SUB</option>

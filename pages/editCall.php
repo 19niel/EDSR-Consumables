@@ -108,7 +108,7 @@
                                         <label for="activityBranch" class="form-label">Branch <span class="req">*</span></label>
                                         <select name="activityBranch" class="form-control form-select" id="activityBranch" required>
                                             <?php 
-                                            $branches = ['MM','ANG','CAB','LAU','BAT','NAG','SUB','BAC','CEB','DUM','ILO','TAC','CDO','DAV','GEN','ZAM'];
+                                            $branches = ['MM','ANG','CAB', 'CAV','LAU', 'LAG','BAT','NAG','SUB','BAC','CEB','DUM','ILO','TAC','CDO','DAV','GEN','ZAM'];
                                             foreach($branches as $b) {
                                                 $sel = ($callData['activityBranch'] == $b) ? 'selected' : '';
                                                 echo "<option value='$b' $sel>$b</option>";
