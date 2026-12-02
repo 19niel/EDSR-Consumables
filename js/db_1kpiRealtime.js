@@ -54,18 +54,19 @@ function updateSalesMeterRealtime() {
     let targetGoal = 0;
     const targets = window.dashboardConfig && window.dashboardConfig.targets 
         ? window.dashboardConfig.targets 
-        : { km_machine: 5000000, riso_machine: 5000000, km_consumables: 5000000, riso_consumables: 5000000 };
+        : { km_pp: 5000000, km_mfp: 5000000, riso_machine: 5000000, km_consumables: 5000000, riso_consumables: 5000000 };
     
     const selectedSbu = window.currentSbuFilter || 'all';
     
     if (selectedSbu === 'all') {
-        targetGoal = targets.km_machine + targets.riso_machine + targets.km_consumables + targets.riso_consumables;
+        targetGoal = (targets.km_pp || 0) + (targets.km_mfp || 0) + (targets.riso_machine || 0) + (targets.km_consumables || 0) + (targets.riso_consumables || 0);
     } else {
         const sbus = selectedSbu.split(',');
-        if (sbus.includes('km_machine')) targetGoal += targets.km_machine;
-        if (sbus.includes('riso_machine')) targetGoal += targets.riso_machine;
-        if (sbus.includes('km_consumables')) targetGoal += targets.km_consumables;
-        if (sbus.includes('riso_consumables')) targetGoal += targets.riso_consumables;
+        if (sbus.includes('km_pp')) targetGoal += (targets.km_pp || 0);
+        if (sbus.includes('km_mfp')) targetGoal += (targets.km_mfp || 0);
+        if (sbus.includes('riso_machine')) targetGoal += (targets.riso_machine || 0);
+        if (sbus.includes('km_consumables')) targetGoal += (targets.km_consumables || 0);
+        if (sbus.includes('riso_consumables')) targetGoal += (targets.riso_consumables || 0);
     }
     
     // Fallback if something went wrong

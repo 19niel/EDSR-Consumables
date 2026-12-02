@@ -17,8 +17,10 @@ $sbuArray = explode(',', $sbuFilter);
 if (!in_array('all', $sbuArray) && !empty($sbuFilter)) {
     foreach ($sbuArray as $sbu) {
         $sbu = trim($sbu);
-        if ($sbu === 'km_machine') {
-            $sbuConditions[] = "(EXISTS (SELECT 1 FROM product_details pd WHERE pd.encodedID = encoded.id AND pd.productTypeID = 350) OR encoded.sbu IN ('OP - MFP', 'OP - PP', '339', '340'))";
+        if ($sbu === 'km_pp') {
+            $sbuConditions[] = "encoded.sbu IN ('OP - PP', '340')";
+        } elseif ($sbu === 'km_mfp') {
+            $sbuConditions[] = "encoded.sbu IN ('OP - MFP', '339')";
         } elseif ($sbu === 'riso_machine') {
             $sbuConditions[] = "(EXISTS (SELECT 1 FROM product_details pd WHERE pd.encodedID = encoded.id AND pd.productTypeID = 351) OR encoded.sbu IN ('OP - Riso', '341'))";
         } elseif ($sbu === 'km_consumables') {

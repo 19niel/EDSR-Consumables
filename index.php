@@ -34,7 +34,7 @@ include('php/autoLogin.php');
         <img class="logo" src="scratch/UBIX_LOGO.png" alt="UBIX Logo">
         <form name="form" action="php/login.php" method="POST">
             <div class="title">
-                E-DSR <span style="color: var(--login-primary);">Consumables</span>
+                E-DSR <span style="color: var(--login-primary);">Outright Purchase</span>
             </div>
 
             <div class="txt_field">

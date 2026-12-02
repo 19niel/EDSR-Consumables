@@ -4,17 +4,19 @@ include('../php/accountList.php');
 include('../php/db_conn.php'); 
 
 // Fetch dynamic configuration target limits directly from database
-$targetKmMachine = 5000000.00; // System fallback default
+$targetKmPp = 5000000.00; // System fallback default
+$targetKmMfp = 5000000.00; // System fallback default
 $targetRisoMachine = 5000000.00; // System fallback default
 $targetKmCons = 5000000.00;
 $targetRisoCons = 5000000.00;
 
-$settingsQuery = "SELECT setting_key, setting_value FROM dashboard_settings WHERE setting_key IN ('kpi_target_km_machine', 'kpi_target_riso_machine', 'kpi_target_km_cons', 'kpi_target_riso_cons')";
+$settingsQuery = "SELECT setting_key, setting_value FROM dashboard_settings WHERE setting_key IN ('kpi_target_km_pp', 'kpi_target_km_mfp', 'kpi_target_riso_machine', 'kpi_target_km_cons', 'kpi_target_riso_cons')";
 $settingsResult = mysqli_query($conn, $settingsQuery);
 
 if ($settingsResult && mysqli_num_rows($settingsResult) > 0) {
     while ($row = mysqli_fetch_assoc($settingsResult)) {
-        if ($row['setting_key'] === 'kpi_target_km_machine') $targetKmMachine = floatval($row['setting_value']);
+        if ($row['setting_key'] === 'kpi_target_km_pp') $targetKmPp = floatval($row['setting_value']);
+        elseif ($row['setting_key'] === 'kpi_target_km_mfp') $targetKmMfp = floatval($row['setting_value']);
         elseif ($row['setting_key'] === 'kpi_target_riso_machine') $targetRisoMachine = floatval($row['setting_value']);
         elseif ($row['setting_key'] === 'kpi_target_km_cons') $targetKmCons = floatval($row['setting_value']);
         elseif ($row['setting_key'] === 'kpi_target_riso_cons') $targetRisoCons = floatval($row['setting_value']);
@@ -85,8 +87,11 @@ $userRole = isset($_SESSION['category']) ? strtoupper(trim($_SESSION['category']
                             <input type="checkbox" class="btn-check sbu-toggle" id="sbu_all" value="all" checked autocomplete="off">
                             <label class="btn btn-outline-secondary fw-bold px-4 py-2" for="sbu_all" style="font-size: 0.85rem;">All</label>
 
-                            <input type="checkbox" class="btn-check sbu-toggle" id="sbu_km_machine" value="km_machine" autocomplete="off">
-                            <label class="btn btn-outline-secondary fw-bold px-3 py-2" for="sbu_km_machine" style="font-size: 0.85rem;">KM Machine</label>
+                            <input type="checkbox" class="btn-check sbu-toggle" id="sbu_km_pp" value="km_pp" autocomplete="off">
+                            <label class="btn btn-outline-secondary fw-bold px-3 py-2" for="sbu_km_pp" style="font-size: 0.85rem;">KM PP</label>
+
+                            <input type="checkbox" class="btn-check sbu-toggle" id="sbu_km_mfp" value="km_mfp" autocomplete="off">
+                            <label class="btn btn-outline-secondary fw-bold px-3 py-2" for="sbu_km_mfp" style="font-size: 0.85rem;">KM MFP</label>
 
                             <input type="checkbox" class="btn-check sbu-toggle" id="sbu_riso_machine" value="riso_machine" autocomplete="off">
                             <label class="btn btn-outline-secondary fw-bold px-3 py-2" for="sbu_riso_machine" style="font-size: 0.85rem;">Riso Machine</label>
@@ -189,7 +194,8 @@ $userRole = isset($_SESSION['category']) ? strtoupper(trim($_SESSION['category']
     <script>
         window.dashboardConfig = {
             targets: {
-                km_machine: <?php echo $targetKmMachine; ?>,
+                km_pp: <?php echo $targetKmPp; ?>,
+                km_mfp: <?php echo $targetKmMfp; ?>,
                 riso_machine: <?php echo $targetRisoMachine; ?>,
                 km_consumables: <?php echo $targetKmCons; ?>,
                 riso_consumables: <?php echo $targetRisoCons; ?>
