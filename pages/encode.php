@@ -325,7 +325,7 @@
                                     </div>
 
                                     <div class="col-md-6 col-lg-4 col-xl-3">
-                                        <label for="proposedPrice" class="form-label">Proposed Price (Add the Vat Inv Price Here) <span class="req">*</span></label>
+                                        <label for="proposedPrice" class="form-label">Proposed Price (Add the Vat Ex Price Here) <span class="req">*</span></label>
                                         <input type="number" class="form-control" id="proposedPrice" name="proposedPrice" step="0.01" required/>
                                     </div>
 
