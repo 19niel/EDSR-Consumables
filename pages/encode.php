@@ -87,7 +87,7 @@
                                         <input type="date" class="form-control" id="callDate" required name="callDate" min="<?php echo $min; ?>" max="<?php echo $max; ?>" />
                                     </div>
                                     
-                                    <div class="col-md-6 col-lg-4 col-xl-3">
+                                    <!-- <div class="col-md-6 col-lg-4 col-xl-3">
                                        <label for="team" class="form-label">Branch <span class="req">*</span></label>
                                         <select name="team" class="form-control form-select" id="team" required>
                                             <option value="" disabled selected>-- Select Branch --</option>
@@ -111,7 +111,7 @@
                                             <option value="ZAM">ZAM</option>
                                         </select> 
                                         <!-- these are branches options but I just reuse the team columns and id for easy storage, disregard the naming  -->
-                                    </div>
+                                    </div> -->
 
                                 </div>
                             </div>
