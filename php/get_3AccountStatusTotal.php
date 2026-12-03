@@ -48,12 +48,13 @@ $result = mysqli_query($conn, $query);
 
 // Setup baseline payload map structure
 $response = [    
-    'mm'       => 0,
-    'luzon'    => 0,
-    'visayas'  => 0,
-    'mindanao' => 0,
-    'total'    => 0,
-    'success'  => true
+    'mm'         => 0,
+    'calabarzon' => 0,
+    'luzon'      => 0,
+    'visayas'    => 0,
+    'mindanao'   => 0,
+    'total'      => 0,
+    'success'    => true
 ];
 
 if ($result) {
@@ -63,6 +64,8 @@ if ($result) {
         
         if ($region === 'MM') {
             $response['mm'] = $count;
+        } elseif ($region === 'CALABARZON') {
+            $response['calabarzon'] = $count;
         } elseif ($region === 'LUZON') {
             $response['luzon'] = $count;
         } elseif ($region === 'VISAYAS') {
@@ -73,7 +76,7 @@ if ($result) {
     }
     
     // Aggregated data total summary tally calculation
-    $response['total'] = $response['mm'] + $response['luzon'] + $response['visayas'] + $response['mindanao'];
+    $response['total'] = $response['mm'] + $response['calabarzon'] + $response['luzon'] + $response['visayas'] + $response['mindanao'];
 } else {
     $response['success'] = false;
 }

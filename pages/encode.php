@@ -111,7 +111,7 @@
                                             <option value="ZAM">ZAM</option>
                                         </select> 
                                         <!-- these are branches options but I just reuse the team columns and id for easy storage, disregard the naming  -->
-                                    </div> -->
+                                    </div> 
 
                                 </div>
                             </div>
@@ -258,7 +258,8 @@
                                         <select name="region1" class="form-control form-select" id="region1" required>
                                             <option value="" disabled selected>-- Select Region --</option>
                                             <option value="MM">MM</option>
-                                            <option value="LUZON">LUZON</option>
+                                            <option value="CALABARZON">CALABARZON</option>
+                                            <option value="LUZON">NORTH LUZON</option>
                                             <option value="VISAYAS">VISAYAS</option>
                                             <option value="MINDANAO">MINDANAO</option>
                                         </select>

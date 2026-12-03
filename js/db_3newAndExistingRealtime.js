@@ -8,11 +8,12 @@ $(document).ready(function () {
         regionDeliveredChart = new Chart(ctx, {
             type: 'doughnut',
             data: {
-                labels: ['MM', 'Luzon', 'Visayas', 'Mindanao'],
+                labels: ['MM', 'Calabarzon', 'Luzon', 'Visayas', 'Mindanao'],
                 datasets: [{
-                    data: [0, 0, 0, 0],
+                    data: [0, 0, 0, 0, 0],
                     backgroundColor: [
                         '#0d6efd', // MM
+                        '#6f42c1', // Calabarzon
                         '#198754', // Luzon
                         '#ffc107', // Visayas
                         '#dc3545'  // Mindanao
@@ -84,23 +85,26 @@ $(document).ready(function () {
         if (!regionDeliveredChart) return;
 
         const mm = parseInt(data.mm) || 0;
+        const calabarzon = parseInt(data.calabarzon) || 0;
         const luzon = parseInt(data.luzon) || 0;
         const visayas = parseInt(data.visayas) || 0;
         const mindanao = parseInt(data.mindanao) || 0;
         const total = parseInt(data.total) || 0;
 
-        regionDeliveredChart.data.datasets[0].data = [mm, luzon, visayas, mindanao];
+        regionDeliveredChart.data.datasets[0].data = [mm, calabarzon, luzon, visayas, mindanao];
         regionDeliveredChart.update();
 
         // Update counts
         const elTotal = document.getElementById('donutTotalCount');
         const elMM = document.getElementById('mmCount');
+        const elCalabarzon = document.getElementById('calabarzonCount');
         const elLuzon = document.getElementById('luzonCount');
         const elVisayas = document.getElementById('visayasCount');
         const elMindanao = document.getElementById('mindanaoCount');
 
         if (elTotal) elTotal.innerText = total;
         if (elMM) elMM.innerText = mm;
+        if (elCalabarzon) elCalabarzon.innerText = calabarzon;
         if (elLuzon) elLuzon.innerText = luzon;
         if (elVisayas) elVisayas.innerText = visayas;
         if (elMindanao) elMindanao.innerText = mindanao;
@@ -109,11 +113,13 @@ $(document).ready(function () {
         const calcPercent = (val, total) => total > 0 ? ((val / total) * 100).toFixed(1) + '%' : '0.0%';
         
         const elMMPercent = document.getElementById('mmPercent');
+        const elCalabarzonPercent = document.getElementById('calabarzonPercent');
         const elLuzonPercent = document.getElementById('luzonPercent');
         const elVisayasPercent = document.getElementById('visayasPercent');
         const elMindanaoPercent = document.getElementById('mindanaoPercent');
 
         if (elMMPercent) elMMPercent.innerText = calcPercent(mm, total);
+        if (elCalabarzonPercent) elCalabarzonPercent.innerText = calcPercent(calabarzon, total);
         if (elLuzonPercent) elLuzonPercent.innerText = calcPercent(luzon, total);
         if (elVisayasPercent) elVisayasPercent.innerText = calcPercent(visayas, total);
         if (elMindanaoPercent) elMindanaoPercent.innerText = calcPercent(mindanao, total);

@@ -4,21 +4,28 @@ document.addEventListener("DOMContentLoaded", function () {
 
     // Company business rules lookup table
     const branchToRegionMap = {
+        // MM
         'MM': 'MM',
-        'ANG': 'LUZON', 
-        'CAB': 'LUZON', 
-        'LAU': 'LUZON', 
-        'BAT': 'LUZON', 
-        'NAG': 'LUZON', 
+        // CALABARZON
+        'CAV': 'CALABARZON',
+        'LAG': 'CALABARZON',
+        'BAT': 'CALABARZON',
+        'NAG': 'CALABARZON',
+        // North Luzon
+        'ANG': 'LUZON',
+        'CAB': 'LUZON',
+        'LAU': 'LUZON',
         'SUB': 'LUZON',
-        'BAC': 'VISAYAS', 
-        'CEB': 'VISAYAS', 
-        'DUM': 'VISAYAS', 
-        'ILO': 'VISAYAS', 
+        // Visayas
+        'CEB': 'VISAYAS',
+        'BAC': 'VISAYAS',
+        'DUM': 'VISAYAS',
+        'ILO': 'VISAYAS',
         'TAC': 'VISAYAS',
-        'CDO': 'MINDANAO', 
-        'DAV': 'MINDANAO', 
-        'GEN': 'MINDANAO', 
+        // Mindanao
+        'CDO': 'MINDANAO',
+        'DAV': 'MINDANAO',
+        'GEN': 'MINDANAO',
         'ZAM': 'MINDANAO'
     };
 
